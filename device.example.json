@@ -1,0 +1,9 @@
+{
+  "transport":"tcp",
+  "host":"127.0.0.1",
+  "port":1502,
+  "unit_id":1,
+  "timeout":2.0,
+  "allow_writes":false,
+  "mappings":{}
+}

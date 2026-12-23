@@ -1,0 +1,6 @@
+{
+  "rungs": [
+    {"branches": [["X0", "!X1"], ["X2", "M1"]], "coil": "Y0"},
+    {"branches": [["Y0"]], "coil": "M0"}
+  ]
+}

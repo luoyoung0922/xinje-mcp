@@ -1,0 +1,48 @@
+{
+  "state": "D0",
+  "shadow": "D1",
+  "reset": "X1",
+  "steps": [
+    {
+      "name": "待机",
+      "transitions": [
+        {
+          "when": "X2",
+          "next": "故障"
+        },
+        {
+          "when": "X0",
+          "next": "运行"
+        }
+      ]
+    },
+    {
+      "name": "运行",
+      "outputs": [
+        "M0"
+      ],
+      "delay": {
+        "timer": "T0",
+        "ms": 300
+      },
+      "when": "SM0",
+      "next": "完成"
+    },
+    {
+      "name": "完成",
+      "outputs": [
+        "M1"
+      ],
+      "when": "X3",
+      "next": "待机"
+    },
+    {
+      "name": "故障",
+      "outputs": [
+        "M2"
+      ],
+      "when": "X4",
+      "next": "待机"
+    }
+  ]
+}

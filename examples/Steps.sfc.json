@@ -1,0 +1,29 @@
+{
+  "state": "D0",
+  "shadow": "D1",
+  "reset": "X1",
+  "steps": [
+    {
+      "name": "待机",
+      "when": "X0",
+      "next": "夹紧"
+    },
+    {
+      "name": "夹紧",
+      "outputs": [
+        "M10"
+      ],
+      "when": "X2",
+      "next": "加工"
+    },
+    {
+      "name": "加工",
+      "outputs": [
+        "M10",
+        "M11"
+      ],
+      "when": "X3",
+      "next": "待机"
+    }
+  ]
+}

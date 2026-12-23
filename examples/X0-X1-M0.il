@@ -1,0 +1,4 @@
+LD X0
+OR M0
+ANI X1
+OUT M0

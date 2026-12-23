@@ -1,0 +1,10 @@
+{
+  "scan_ms": 100,
+  "steps": [
+    {"inputs":{"X0":true},"expect":{"T0":false,"M0":false}},
+    {"inputs":{},"expect":{"T0":false,"M0":false}},
+    {"inputs":{},"expect":{"T0":true,"M0":true}},
+    {"inputs":{"X0":false},"expect":{"T0":false,"M0":true}},
+    {"inputs":{"X1":true},"expect":{"T0":false,"M0":false}}
+  ]
+}

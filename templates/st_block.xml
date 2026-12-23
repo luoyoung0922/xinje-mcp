@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SerialPOU>
+  <Version>1</Version>
+  <POUList />
+  <STPOUList>
+    <POUInfo>
+      <Name>Example</Name>
+      <ExtendInfo>
+        <Author />
+        <Version>1.0.0</Version>
+        <DateTime />
+        <Comment />
+      </ExtendInfo>
+      <ParamVars />
+      <ID>0</ID>
+      <ResultCode />
+      <SourceCode />
+      <MarkerList />
+      <Type>FunctionBlock</Type>
+      <Language>ST</Language>
+      <IsInternalEnable>false</IsInternalEnable>
+      <EncryptInfo>
+        <IsEncrypt>false</IsEncrypt>
+      </EncryptInfo>
+      <TypeAttributes>
+        <CommentInfos />
+      </TypeAttributes>
+    </POUInfo>
+  </STPOUList>
+  <EncryPOUList />
+</SerialPOU>
